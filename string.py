@@ -112,6 +112,9 @@ s = "Python"
 print(s[0])
 print(s[2])
 
+name = input("enter a name:",)
+print("hello", name)
+
 
 
 

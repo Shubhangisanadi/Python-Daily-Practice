@@ -1,5 +1,5 @@
 # 1. Print numbers from 1 to 10
-
+'''
 for i in range(1, 11):
     print(i)
 
@@ -440,6 +440,6 @@ while choice != "3":
 n = 20
 while n >= 0:
     print(n)
-    n -= 2
+    n -= 2  '''
 
  

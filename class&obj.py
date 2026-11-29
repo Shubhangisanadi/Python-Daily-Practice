@@ -592,6 +592,10 @@ print("Insurance:", v1.calculate_insurance(5))
 v1.update_price(850000)
 
 print("Total Vehicles:", Vehicle.vehicle_count)
+
+
+
+
         
 
     
