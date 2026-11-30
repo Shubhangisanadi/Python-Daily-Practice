@@ -18,7 +18,7 @@ class Book:
     def __init__(self, title, author):
         self.title = title
         self.author = author
-        self.checked_out = self.checked_out = False
+        self.is_checked_out = False
 
     def checked_out(self):
         self.is_checked_out = True
@@ -31,10 +31,10 @@ class Book:
 b1 = Book("Python", "SQL")
 print(b1.is_checked_out)
 
-b1.checkout()
+b1.checked_out()
 print(b1.is_checked_out)
 
-b1.retrun_book()
+b1.return_book()
 print(b1.is_checked_out)
 
 
