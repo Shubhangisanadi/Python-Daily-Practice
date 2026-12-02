@@ -116,7 +116,7 @@ class Child(Parent):
 
 c1 = Child()
 c1.display()
-c1.show()'''
+c1.show()
 
 # loops 
 #1.
@@ -153,5 +153,17 @@ for i in range(1, 11):
 
 # 7.
 for i in range(5, 0, -1):
-    print(i)
+    print(i)'''
+
+
+day = int(input("enter a day number:"))
+match day:
+    case 1 | 2 | 3:
+        print("monday")
+    case 4 | 5:
+        print("tuesday")
+    case 6 | 7:
+        print("wenesday")
+    case _:  
+        print("Invalid day")
 
