@@ -153,7 +153,7 @@ for i in range(1, 11):
 
 # 7.
 for i in range(5, 0, -1):
-    print(i)'''
+    print(i)
 
 
 day = int(input("enter a day number:"))
@@ -166,4 +166,92 @@ match day:
         print("wenesday")
     case _:  
         print("Invalid day")
+
+n = int(input("Enter number of terms:"))
+a = 0
+b = 1
+for i in range(n):
+    print(a, end = "")
+    a, b = b, a + b
+
+num = [10, 45, 20, 89, 32]
+largest = num[0]
+for i in num:
+    if i > largest:
+        largest = i
+        print("Largest:", largest)
+
+num = [10, 15, 20, 25, 30, 35]
+even = []
+odd = []
+for i in num:
+    if i % 2 == 0:
+        even.append(i)
+    else:
+        odd.append(i)
+        print("Even number:", even)
+        print("Odd number:", odd)
+
+num = [10, 20, 10, 30, 20, 40]
+result = []
+for i in num:
+    if i not in result:
+        result.append(i)
+        print(result)
+
+# Python Mini Projects
+# 1. Simple Calculator
+a = int(input("First Number:"))
+b = int(input("Second Number:"))
+
+print("Add =", a + b)
+print("Subtract =", a - b)
+print("Multiply =", a * b)
+print("Divide =", a / b)
+
+# 2. Number Guessing Game
+import random
+number = random.randint(1, 10)
+guess = int(input("Guess a number:"))
+
+if guess == number:
+    print("You Win!")
+else:
+    print("Try Again!")'''
+
+# 3. Password Generator
+import random
+import string
+
+password = ''.join(
+    random.choice(
+        string.ascii_letters + string.digits
+    ) for i in range(8)
+)
+
+print(password)
+
+# 4. To-Do List App
+tasks = []
+task = input("enter task:")
+task.append(task)
+
+print("your tasks:")
+for  t in tasks:
+    print("-", t)
+
+# 5. Weather Checker
+temp = int(input("enter temperature (c):"))
+if temp < 15:
+    print("it's pleasant!")
+else:
+    print("it's hot!")
+
+# 6. Email Sender
+sender = "your_"
+
+
+
+
+
 
